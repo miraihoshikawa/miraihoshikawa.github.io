@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import { BioText } from "@/components/shared/BioText";
 import { profile } from "@/data/profile";
 import { capabilities } from "@/data/skills";
 import { SectionWrapper } from "@/components/layout/SectionWrapper";
@@ -44,13 +45,13 @@ export function AboutIntro() {
               <span className="block sm:inline">{profile.labs[0]}</span>
             </p>
             <p className="mt-5 hidden max-w-[40em] text-[16px] leading-[1.9] text-[var(--text-body)] md:block">
-              {profile.bio}
+              <BioText text={profile.bio} />
             </p>
           </div>
         </div>
         {/* スマホは写真の横が狭いので、自己紹介は下に回す */}
         <p className="mt-5 text-[15px] leading-[1.9] text-[var(--text-body)] md:hidden">
-          {profile.bio}
+          <BioText text={profile.bio} />
         </p>
         <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3 text-[15px] md:ml-[11.5rem]">
           <TextLink href="/about/">プロフィールと活動の詳細</TextLink>

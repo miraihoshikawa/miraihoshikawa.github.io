@@ -1,14 +1,15 @@
 export const profile = {
   name: "干川 未来",
   nameEn: "Mirai Hoshikawa",
-  bio: "高専で電子メディア工学を学んだのち筑波大学に編入、現在は同大学院でサイバニクス研究室に所属。マルチモーダル生体情報を用いた支援ロボットの研究を行いながら、インタラクティブアートやライブ演出、配信統合システムなど、研究と表現を横断する制作を続けている。",
+  // \n で改行、{ } で囲んだ語句は途中で折り返さない（BioText）
+  bio: "{高専で}{電子メディア工学を}{学んだのち}{筑波大学に編入。}\n{現在は}{同大学院で}{サイバニクス研究室に}{所属。}\n{マルチモーダル生体情報を}{用いた}{支援ロボットの}{研究を}{行いながら、}{インタラクティブアートや}{ライブ演出など、}{研究と表現を}{横断する}{制作を}{続けている。}",
   university: "筑波大学大学院 知能機能システム学位プログラム 2年",
   labs: [
     "サイバニクス研究室（システム情報系）",
     "日本財団HUMAIプログラム GS枠採択（Sメンバー）",
     "富山文化財団 第8期奨学生",
   ],
-  email: "hoshikawa.153@gmail.com",
+  email: "hoshikawa.cps@gmail.com",
   hometown: "群馬県草津町",
   hobbies: ["アニメ鑑賞", "カメラ", "旅行", "物作り"],
   axes: [
@@ -89,8 +90,13 @@ export const profile = {
     // 受賞・奨学・採択（新→旧）
     honors: [
       {
+        date: "2026.11",
+        text: "HAI '26 Best Poster Award（BAKEBAKE: Making Ambiguous Experiences Visible through Generative Yōkai、共著）",
+        url: "https://doi.org/10.1145/3841580.3845680",
+      },
+      {
         date: "2026.07",
-        text: "アート＆テクノロジー東北 2026 最優秀賞（Relational Coral・インタラクティブ作品部門）",
+        text: "アート＆テクノロジー東北 2026 最優秀賞（Relational Coral）",
       },
       {
         date: "2026.07",
@@ -124,7 +130,7 @@ export const profile = {
       },
       {
         date: "2026.11",
-        text: "Kosuke Shimizu, Riri Ikebe, Hiroki Ichikura, Mirai Hoshikawa, “BAKEBAKE: Making Ambiguous Experiences Visible through Generative Yōkai,” Proceedings of the 14th International Conference on Human-Agent Interaction (HAI '26), ACM, 2026年11月.",
+        text: "Kosuke Shimizu, Riri Ikebe, Hiroki Ichikura, Mirai Hoshikawa, “BAKEBAKE: Making Ambiguous Experiences Visible through Generative Yōkai,” Proceedings of the 14th International Conference on Human-Agent Interaction (HAI '26), ACM, 2026年11月. (Best Poster Award)",
         url: "https://doi.org/10.1145/3841580.3845680",
       },
       {
@@ -173,7 +179,7 @@ export const profile = {
       { date: "2025.08", text: "TOKYO NODE XRハッカソン（ばけばけXR）" },
       { date: "2025.08", text: "Tsukuba connect #79（Vital Room / ばけばけXR）" },
       {
-        date: "2023",
+        date: "2023.10",
         text: "干川未来「音浮」J-WAVE INNOVATION WORLD FESTA 2023",
         url: "https://www.j-wave.co.jp/iwf2023/",
       },

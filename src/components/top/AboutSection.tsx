@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { BioText } from "@/components/shared/BioText";
 import { profile } from "@/data/profile";
 import { SectionWrapper } from "@/components/layout/SectionWrapper";
 import { SectionHeading } from "@/components/shared/SectionHeading";
@@ -30,7 +31,7 @@ export function AboutSection({
 
       {/* 何をしている人かを最初の画面で伝える自己紹介文（名前の直下） */}
       <p className="reveal -mt-4 mb-14 max-w-[40em] text-[17px] leading-[1.9] text-[var(--text-body)] md:-mt-6 md:mb-16 md:text-lg">
-        {profile.bio}
+        <BioText text={profile.bio} />
       </p>
 
       {/* Top: portrait + content */}
