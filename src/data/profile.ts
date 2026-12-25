@@ -120,6 +120,11 @@ export const profile = {
     // 研究発表（引用形式・任意でリンク）
     publications: [
       {
+        date: "2027.02",
+        text: "Mirai Hoshikawa, Riri Ikebe, Hiroki Ichikura, Kosuke Shimizu, “Bakebake XR: Returning Archived Yokai Legends to the Body,” IEEE VR 2027 XR Gallery, 2027. (Accepted)",
+        url: "https://bakebake.org/activities/ieee-vr-2027.html",
+      },
+      {
         date: "2027.01",
         text: "Mirai Hoshikawa, Akira Uehara, Yoshiyuki Sankai, Hiroaki Kawamoto, “Development of Cybernic Master-Remote System Controlled by Multimodal Vital Information,” Proceedings of the 2027 IEEE/SICE International Symposium on System Integrations (SII), 2027. (Accepted)",
       },
@@ -155,7 +160,7 @@ export const profile = {
       },
       {
         date: "2025.01",
-        text: "Akira Uehara, Mirai Hoshikawa, Kazutomo Baba, Andrey Mikhailov, Hiroaki Kawamoto, Yoshiyuki Sankai, “Study on Robotic Cell Culture Systems for Autonomous Cultivation of Fibroblast Cells,” Proceedings of the 2024 IEEE/SICE International Symposium on System Integrations (SII), pp.259–264, 2025.",
+        text: "Akira Uehara, Mirai Hoshikawa, Kazutomo Baba, Andrey Mikhailov, Hiroaki Kawamoto, Yoshiyuki Sankai, “Study on Robotic Cell Culture Systems for Autonomous Cultivation of Fibroblast Cells,” Proceedings of the 2025 IEEE/SICE International Symposium on System Integrations (SII), pp.259–264, 2025.",
         url: "https://ieeexplore.ieee.org/document/10870591",
       },
     ],
